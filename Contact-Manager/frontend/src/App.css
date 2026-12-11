@@ -1,0 +1,87 @@
+body {
+  background: #eef3f8;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 85%;
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 25px;
+  text-align: center;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px #cccccc;
+}
+
+h1 {
+  color: #1976d2;
+}
+
+h2 {
+  color: #333;
+}
+
+h3 {
+  color: #1976d2;
+}
+
+input {
+  display: block;
+  width: 90%;
+  padding: 12px;
+  margin: 12px auto;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 6px;
+  background: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #125ca5;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.contact {
+  background: #e8f2ff;
+  margin: 15px 0;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.contact h3 {
+  color: #1976d2;
+}
+
+.delete-btn {
+  background: #e53935;
+}
+
+.delete-btn:hover {
+  background: #b71c1c;
+}
+
+.cancel-btn {
+  background: #777;
+}
+
+.message {
+  color: #16833b;
+  font-weight: bold;
+}
